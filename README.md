@@ -4,6 +4,9 @@
 - Python  <code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/python.png" alt="Python" title="Python"/></code>
 - SQL  <code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mysql.png" alt="MySQL" title="MySQL"/></code>
 # Analisis de datos:
-- Excel <img width="52" height="52" alt="image" src="https://github.com/user-attachments/assets/b223de10-3355-419f-a565-fa27df74d539" />
-- Power Pivot 
+- Excel 
+- Power Pivot
+- power query
+- power BI
+
 
